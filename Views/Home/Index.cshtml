@@ -1,0 +1,52 @@
+﻿@{
+    ViewData["Title"] = "Inicio";
+}
+
+<div class="text-center">
+    <div class="mb-5">
+        <h1 class="display-3 fw-bold text-indigo">EmilyAyuda</h1>
+        <p class="lead text-muted">Sistema de Gestión Académica</p>
+    </div>
+
+    <div class="row g-4 mt-4">
+        <div class="col-md-6 col-lg-3">
+            <div class="card shadow-indigo-sm h-100">
+                <div class="card-body text-center">
+                    <h5 class="card-title text-indigo">Estudiantes</h5>
+                    <p class="card-text">Gestiona la información de los estudiantes</p>
+                    <a asp-controller="Estudiantes" asp-action="Index" class="btn btn-outline-indigo">Ver</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-6 col-lg-3">
+            <div class="card shadow-indigo-sm h-100">
+                <div class="card-body text-center">
+                    <h5 class="card-title text-indigo">Cursos</h5>
+                    <p class="card-text">Administra los cursos disponibles</p>
+                    <a asp-controller="Cursos" asp-action="Index" class="btn btn-outline-indigo">Ver</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-6 col-lg-3">
+            <div class="card shadow-indigo-sm h-100">
+                <div class="card-body text-center">
+                    <h5 class="card-title text-indigo">Tareas</h5>
+                    <p class="card-text">Revisa y gestiona las tareas</p>
+                    <a asp-controller="Tareas" asp-action="Index" class="btn btn-outline-indigo">Ver</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-6 col-lg-3">
+            <div class="card shadow-indigo-sm h-100">
+                <div class="card-body text-center">
+                    <h5 class="card-title text-indigo">Pagos</h5>
+                    <p class="card-text">Control de pagos y mensualidades</p>
+                    <a asp-controller="Pagos" asp-action="Index" class="btn btn-outline-indigo">Ver</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

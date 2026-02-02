@@ -1,0 +1,69 @@
+﻿@model IEnumerable<EmilyAyuda.Models.Asistencia>
+@{
+    ViewData["Title"] = "Asistencias";
+}
+
+<div class="container-fluid">
+    <div class="d-flex justify-content-between align-items-center mb-4">
+        <h2 class="text-indigo">Asistencias</h2>
+        <a asp-action="Create" class="btn btn-indigo">Crear Nueva</a>
+    </div>
+
+    <div class="card shadow-indigo">
+        <div class="card-body">
+            <div class="table-responsive">
+                <table class="table table-striped table-hover">
+                    <thead class="table-light">
+                        <tr>
+                            <th>@Html.DisplayNameFor(model => model.Fecha)</th>
+                            <th>@Html.DisplayNameFor(model => model.HoraRegistro)</th>
+                            <th>@Html.DisplayNameFor(model => model.Presente)</th>
+                            <th>@Html.DisplayNameFor(model => model.Justificada)</th>
+                            <th>@Html.DisplayNameFor(model => model.Observaciones)</th>
+                            <th>@Html.DisplayNameFor(model => model.Estudiante)</th>
+                            <th>@Html.DisplayNameFor(model => model.Curso)</th>
+                            <th>Acciones</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        @foreach (var item in Model)
+                        {
+                            <tr>
+                                <td>@Html.DisplayFor(modelItem => item.Fecha)</td>
+                                <td>@Html.DisplayFor(modelItem => item.HoraRegistro)</td>
+                                <td>
+                                    @if (item.Presente)
+                                    {
+                                        <span class="badge bg-success">Presente</span>
+                                    }
+                                    else
+                                    {
+                                        <span class="badge bg-danger">Ausente</span>
+                                    }
+                                </td>
+                                <td>
+                                    @if (item.Justificada)
+                                    {
+                                        <span class="badge bg-info">Justificada</span>
+                                    }
+                                    else
+                                    {
+                                        <span class="badge bg-secondary">No Justificada</span>
+                                    }
+                                </td>
+                                <td>@Html.DisplayFor(modelItem => item.Observaciones)</td>
+                                <td>@Html.DisplayFor(modelItem => item.Estudiante.Nombre)</td>
+                                <td>@Html.DisplayFor(modelItem => item.Curso.Nombre)</td>
+                                <td>
+                                    <a asp-action="Edit" asp-route-id="@item.AsistenciaId" class="btn btn-sm btn-outline-indigo">Editar</a>
+                                    <a asp-action="Details" asp-route-id="@item.AsistenciaId" class="btn btn-sm btn-outline-secondary">Detalles</a>
+                                    <a asp-action="Delete" asp-route-id="@item.AsistenciaId" class="btn btn-sm btn-outline-danger">Eliminar</a>
+                                </td>
+                            </tr>
+                        }
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+</div>

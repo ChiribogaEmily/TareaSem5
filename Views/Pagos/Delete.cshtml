@@ -1,0 +1,18 @@
+﻿@model EmilyAyuda.Models.Pago
+
+@{
+    ViewData["Title"] = "Eliminar Pago";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<h1 class="text-indigo">@ViewData["Title"]</h1>
+
+<h5>¿Está seguro de que desea eliminar este pago?</h5>
+
+<form asp-action="Delete">
+    <input type="hidden" asp-for="PagoId" />
+    <div class="mb-3">
+        <input type="submit" value="Eliminar" class="btn btn-indigo me-2" />
+        <a class="btn btn-outline-indigo" asp-action="Index">Volver a la Lista</a>
+    </div>
+</form>

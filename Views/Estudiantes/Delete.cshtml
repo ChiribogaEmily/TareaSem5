@@ -1,0 +1,22 @@
+﻿@model EmilyAyuda.Models.Estudiante
+@{
+    ViewData["Title"] = "Eliminar Estudiante";
+}
+
+<div class="row justify-content-center">
+    <div class="col-md-6">
+        <div class="card shadow-indigo">
+            <div class="card-header bg-danger text-white">
+                <h3 class="mb-0">Eliminar Estudiante</h3>
+            </div>
+            <div class="card-body p-4 text-center">
+                <h5 class="mb-4">¿Estás seguro que deseas eliminar este registro?</h5>
+                <form asp-action="Delete">
+                    <input type="hidden" asp-for="EstudianteId" />
+                    <button type="submit" class="btn btn-danger">Eliminar</button>
+                    <a asp-action="Index" class="btn btn-outline-secondary">Cancelar</a>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>

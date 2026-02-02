@@ -1,0 +1,45 @@
+﻿@model EmilyAyuda.Models.Estudiante
+@{
+    ViewData["Title"] = "Detalles del Estudiante";
+}
+
+<div class="row justify-content-center">
+    <div class="col-md-8">
+        <div class="card shadow-indigo">
+            <div class="card-header bg-indigo text-white">
+                <h3 class="mb-0">Detalles del Estudiante</h3>
+            </div>
+            <div class="card-body p-4">
+                <dl class="row">
+                    <dt class="col-sm-4">@Html.DisplayNameFor(model => model.Nombre)</dt>
+                    <dd class="col-sm-8">@Html.DisplayFor(model => model.Nombre)</dd>
+
+                    <dt class="col-sm-4">@Html.DisplayNameFor(model => model.Correo)</dt>
+                    <dd class="col-sm-8">@Html.DisplayFor(model => model.Correo)</dd>
+
+                    <dt class="col-sm-4">@Html.DisplayNameFor(model => model.Telefono)</dt>
+                    <dd class="col-sm-8">@Html.DisplayFor(model => model.Telefono)</dd>
+
+                    <dt class="col-sm-4">@Html.DisplayNameFor(model => model.FechaInscripcion)</dt>
+                    <dd class="col-sm-8">@Html.DisplayFor(model => model.FechaInscripcion)</dd>
+
+                    <dt class="col-sm-4">@Html.DisplayNameFor(model => model.Activo)</dt>
+                    <dd class="col-sm-8">
+                        @if (Model.Activo)
+                        {
+                            <span class="badge bg-success">Activo</span>
+                        }
+                        else
+                        {
+                            <span class="badge bg-secondary">Inactivo</span>
+                        }
+                    </dd>
+                </dl>
+                <div class="mt-4">
+                    <a asp-action="Edit" asp-route-id="@Model.EstudianteId" class="btn btn-indigo">Editar</a>
+                    <a asp-action="Index" class="btn btn-outline-secondary">Volver al Listado</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

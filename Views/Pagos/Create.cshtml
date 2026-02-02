@@ -1,0 +1,62 @@
+﻿@model EmilyAyuda.Models.Pago
+
+@{
+    ViewData["Title"] = "Crear Pago";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<h1 class="text-indigo">@ViewData["Title"]</h1>
+
+<div class="card card-indigo shadow-indigo-sm mb-3">
+    <div class="card-header">Detalles del Pago</div>
+    <div class="card-body">
+        <form asp-action="Create">
+            <div asp-validation-summary="ModelOnly" class="text-danger mb-3"></div>
+
+            <div class="mb-3">
+                <label asp-for="Monto" class="form-label"></label>
+                <input asp-for="Monto" class="form-control" />
+                <span asp-validation-for="Monto" class="text-danger"></span>
+            </div>
+
+            <div class="mb-3">
+                <label asp-for="FechaPago" class="form-label"></label>
+                <input asp-for="FechaPago" type="date" class="form-control" />
+                <span asp-validation-for="FechaPago" class="text-danger"></span>
+            </div>
+
+            <div class="mb-3">
+                <label asp-for="MetodoPago" class="form-label"></label>
+                <input asp-for="MetodoPago" class="form-control" />
+                <span asp-validation-for="MetodoPago" class="text-danger"></span>
+            </div>
+
+            <div class="mb-3">
+                <label asp-for="Concepto" class="form-label"></label>
+                <input asp-for="Concepto" class="form-control" />
+                <span asp-validation-for="Concepto" class="text-danger"></span>
+            </div>
+
+            <div class="form-check mb-3">
+                <input class="form-check-input" asp-for="Pagado" />
+                <label class="form-check-label">@Html.DisplayNameFor(model => model.Pagado)</label>
+            </div>
+
+            <div class="mb-3">
+                <label asp-for="EstudianteId" class="form-label"></label>
+                <select asp-for="EstudianteId" class="form-select" asp-items="ViewBag.EstudianteId"></select>
+            </div>
+
+            <div class="mb-3">
+                <input type="submit" value="Guardar" class="btn btn-indigo me-2" />
+                <a class="btn btn-outline-indigo" asp-action="Index">Volver a la Lista</a>
+            </div>
+        </form>
+    </div>
+</div>
+
+@section Scripts {
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+}

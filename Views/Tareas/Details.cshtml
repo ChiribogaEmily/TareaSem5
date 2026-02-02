@@ -1,0 +1,38 @@
+﻿@model EmilyAyuda.Models.Tarea
+
+@{
+    ViewData["Title"] = "Detalle de Tarea";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<h1 class="text-indigo">@ViewData["Title"]</h1>
+
+<div class="card card-indigo shadow-indigo-sm mb-3">
+    <div class="card-header">Información de la Tarea</div>
+    <div class="card-body">
+        <dl class="row mb-0">
+            <dt class="col-sm-3">Título</dt>
+            <dd class="col-sm-9">@Html.DisplayFor(model => model.Titulo)</dd>
+
+            <dt class="col-sm-3">Descripción</dt>
+            <dd class="col-sm-9">@Html.DisplayFor(model => model.Descripcion)</dd>
+
+            <dt class="col-sm-3">Fecha de Entrega</dt>
+            <dd class="col-sm-9">@Html.DisplayFor(model => model.FechaEntrega.ToShortDateString())</dd>
+
+            <dt class="col-sm-3">Puntos</dt>
+            <dd class="col-sm-9">@Html.DisplayFor(model => model.Puntos)</dd>
+
+            <dt class="col-sm-3">Publicada</dt>
+            <dd class="col-sm-9">@Html.DisplayFor(model => model.Publicada)</dd>
+
+            <dt class="col-sm-3">Curso</dt>
+            <dd class="col-sm-9">@Html.DisplayFor(model => model.Curso.Descripcion)</dd>
+        </dl>
+    </div>
+</div>
+
+<div class="mb-3">
+    <a class="btn btn-indigo me-2" asp-action="Edit" asp-route-id="@Model?.TareaId">Editar</a>
+    <a class="btn btn-outline-indigo" asp-action="Index">Volver a la Lista</a>
+</div>

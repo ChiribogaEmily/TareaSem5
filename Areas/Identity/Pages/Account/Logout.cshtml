@@ -1,0 +1,31 @@
+﻿@page
+@model LogoutModel
+@{
+    ViewData["Title"] = "Cerrar Sesión";
+}
+
+<div class="row justify-content-center">
+    <div class="col-md-6 col-lg-5">
+        <div class="card shadow-indigo">
+            <div class="card-header bg-indigo text-white">
+                <h3 class="mb-0">@ViewData["Title"]</h3>
+            </div>
+            <div class="card-body p-4 text-center">
+                @{
+                    if (User.Identity?.IsAuthenticated ?? false)
+                    {
+                        <p class="mb-4">¿Estás seguro que deseas cerrar sesión?</p>
+                        <form asp-area="Identity" asp-page="/Account/Logout" asp-route-returnUrl="@Url.Page("/", new { area = "" })" method="post">
+                            <button type="submit" class="btn btn-indigo btn-lg px-5">Cerrar Sesión</button>
+                        </form>
+                    }
+                    else
+                    {
+                        <p class="text-success mb-4">Has cerrado sesión exitosamente.</p>
+                        <a asp-page="/Account/Login" class="btn btn-outline-indigo">Iniciar Sesión Nuevamente</a>
+                    }
+                }
+            </div>
+        </div>
+    </div>
+</div>

@@ -1,0 +1,60 @@
+﻿@model EmilyAyuda.Models.Asistencia
+@{
+    ViewData["Title"] = "Detalles de la Asistencia";
+}
+
+<div class="row justify-content-center">
+    <div class="col-md-8">
+        <div class="card shadow-indigo">
+            <div class="card-header bg-indigo text-white">
+                <h3 class="mb-0">Detalles de la Asistencia</h3>
+            </div>
+            <div class="card-body p-4">
+                <dl class="row">
+                    <dt class="col-sm-4">@Html.DisplayNameFor(model => model.Fecha)</dt>
+                    <dd class="col-sm-8">@Html.DisplayFor(model => model.Fecha)</dd>
+
+                    <dt class="col-sm-4">@Html.DisplayNameFor(model => model.HoraRegistro)</dt>
+                    <dd class="col-sm-8">@Html.DisplayFor(model => model.HoraRegistro)</dd>
+
+                    <dt class="col-sm-4">@Html.DisplayNameFor(model => model.Presente)</dt>
+                    <dd class="col-sm-8">
+                        @if (Model.Presente)
+                        {
+                            <span class="badge bg-success">Presente</span>
+                        }
+                        else
+                        {
+                            <span class="badge bg-danger">Ausente</span>
+                        }
+                    </dd>
+
+                    <dt class="col-sm-4">@Html.DisplayNameFor(model => model.Justificada)</dt>
+                    <dd class="col-sm-8">
+                        @if (Model.Justificada)
+                        {
+                            <span class="badge bg-info">Justificada</span>
+                        }
+                        else
+                        {
+                            <span class="badge bg-secondary">No Justificada</span>
+                        }
+                    </dd>
+
+                    <dt class="col-sm-4">@Html.DisplayNameFor(model => model.Observaciones)</dt>
+                    <dd class="col-sm-8">@Html.DisplayFor(model => model.Observaciones)</dd>
+
+                    <dt class="col-sm-4">@Html.DisplayNameFor(model => model.Estudiante)</dt>
+                    <dd class="col-sm-8">@Html.DisplayFor(model => model.Estudiante.Nombre)</dd>
+
+                    <dt class="col-sm-4">@Html.DisplayNameFor(model => model.Curso)</dt>
+                    <dd class="col-sm-8">@Html.DisplayFor(model => model.Curso.Nombre)</dd>
+                </dl>
+                <div class="mt-4">
+                    <a asp-action="Edit" asp-route-id="@Model.AsistenciaId" class="btn btn-indigo">Editar</a>
+                    <a asp-action="Index" class="btn btn-outline-secondary">Volver al Listado</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

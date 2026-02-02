@@ -1,0 +1,420 @@
+﻿/* ========================================
+   PERSONALIZACIÓN ÍNDIGO PARA BOOTSTRAP 5.0
+   Basado en: https://getbootstrap.com/docs/5.0/customize/color/
+   ======================================== */
+
+/* Variables CSS para color índigo oficial de Bootstrap */
+:root {
+    --bs-indigo: #6610f2;
+    --bs-indigo-rgb: 102, 16, 242;
+}
+
+/* ========================================
+   COLORES DE TEXTO
+   ======================================== */
+.text-indigo {
+    color: #6610f2 !important;
+}
+
+/* ========================================
+   BACKGROUNDS
+   ======================================== */
+.bg-indigo {
+    background-color: #6610f2 !important;
+    color: white;
+}
+
+.bg-gradient-indigo {
+    background-image: linear-gradient(180deg, #6610f2 0%, #520dc2 100%) !important;
+    color: white;
+}
+
+/* ========================================
+   BOTONES
+   ======================================== */
+.btn-indigo {
+    color: #fff;
+    background-color: #6610f2;
+    border-color: #6610f2;
+}
+
+    .btn-indigo:hover {
+        color: #fff;
+        background-color: #560dd3;
+        border-color: #510cc7;
+    }
+
+    .btn-indigo:focus,
+    .btn-indigo.focus {
+        color: #fff;
+        background-color: #560dd3;
+        border-color: #510cc7;
+        box-shadow: 0 0 0 0.25rem rgba(125, 52, 244, 0.5);
+    }
+
+    .btn-indigo:active,
+    .btn-indigo.active,
+    .show > .btn-indigo.dropdown-toggle {
+        color: #fff;
+        background-color: #510cc7;
+        border-color: #4c0bbc;
+    }
+
+    .btn-indigo:disabled,
+    .btn-indigo.disabled {
+        color: #fff;
+        background-color: #6610f2;
+        border-color: #6610f2;
+    }
+
+/* Botón outline */
+.btn-outline-indigo {
+    color: #6610f2;
+    border-color: #6610f2;
+}
+
+    .btn-outline-indigo:hover {
+        color: #fff;
+        background-color: #6610f2;
+        border-color: #6610f2;
+    }
+
+    .btn-outline-indigo:focus,
+    .btn-outline-indigo.focus {
+        box-shadow: 0 0 0 0.25rem rgba(102, 16, 242, 0.5);
+    }
+
+    .btn-outline-indigo:active,
+    .btn-outline-indigo.active,
+    .show > .btn-outline-indigo.dropdown-toggle {
+        color: #fff;
+        background-color: #6610f2;
+        border-color: #6610f2;
+    }
+
+    .btn-outline-indigo:disabled,
+    .btn-outline-indigo.disabled {
+        color: #6610f2;
+        background-color: transparent;
+    }
+
+/* ========================================
+   ALERTS
+   ======================================== */
+.alert-indigo {
+    color: #3d0991;
+    background-color: #e0cffc;
+    border-color: #d1bbfa;
+}
+
+    .alert-indigo .alert-link {
+        color: #310774;
+    }
+
+/* ========================================
+   BADGES
+   ======================================== */
+.badge.bg-indigo {
+    background-color: #6610f2 !important;
+}
+
+/* ========================================
+   BORDERS
+   ======================================== */
+.border-indigo {
+    border-color: #6610f2 !important;
+}
+
+/* ========================================
+   LINKS
+   ======================================== */
+.link-indigo {
+    color: #6610f2;
+}
+
+    .link-indigo:hover,
+    .link-indigo:focus {
+        color: #520dc2;
+    }
+
+/* ========================================
+   NAVBAR
+   ======================================== */
+.navbar-indigo {
+    background-color: #6610f2 !important;
+}
+
+    .navbar-indigo .navbar-brand,
+    .navbar-indigo .navbar-nav .nav-link {
+        color: rgba(255, 255, 255, 0.85);
+    }
+
+        .navbar-indigo .navbar-brand:hover,
+        .navbar-indigo .navbar-brand:focus,
+        .navbar-indigo .navbar-nav .nav-link:hover,
+        .navbar-indigo .navbar-nav .nav-link:focus {
+            color: #fff;
+        }
+
+        .navbar-indigo .navbar-nav .nav-link.active,
+        .navbar-indigo .navbar-nav .show > .nav-link {
+            color: #fff;
+        }
+
+    .navbar-indigo .navbar-toggler {
+        border-color: rgba(255, 255, 255, 0.1);
+    }
+
+    .navbar-indigo .navbar-toggler-icon {
+        background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='rgba%28255, 255, 255, 0.85%29' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
+    }
+
+/* ========================================
+   TABLES
+   ======================================== */
+.table-indigo {
+    --bs-table-bg: #e0cffc;
+    --bs-table-striped-bg: #d5c2f8;
+    --bs-table-active-bg: #cab5f3;
+    --bs-table-hover-bg: #d0b9f6;
+    color: #000;
+    border-color: #cab5f3;
+}
+
+/* ========================================
+   FORMS
+   ======================================== */
+.form-control:focus {
+    border-color: #b389f9;
+    box-shadow: 0 0 0 0.25rem rgba(102, 16, 242, 0.25);
+}
+
+.form-select:focus {
+    border-color: #b389f9;
+    box-shadow: 0 0 0 0.25rem rgba(102, 16, 242, 0.25);
+}
+
+.form-check-input:checked[type="checkbox"],
+.form-check-input:checked[type="radio"] {
+    background-color: #6610f2;
+    border-color: #6610f2;
+}
+
+.form-check-input:focus {
+    border-color: #b389f9;
+    box-shadow: 0 0 0 0.25rem rgba(102, 16, 242, 0.25);
+}
+
+/* ========================================
+   PROGRESS BARS
+   ======================================== */
+.progress-bar.bg-indigo {
+    background-color: #6610f2 !important;
+}
+
+/* ========================================
+   LIST GROUP
+   ======================================== */
+.list-group-item-indigo {
+    color: #3d0991;
+    background-color: #e0cffc;
+}
+
+    .list-group-item-indigo.list-group-item-action:hover,
+    .list-group-item-indigo.list-group-item-action:focus {
+        color: #3d0991;
+        background-color: #cab5f3;
+    }
+
+    .list-group-item-indigo.list-group-item-action.active {
+        color: #fff;
+        background-color: #3d0991;
+        border-color: #3d0991;
+    }
+
+/* ========================================
+   CARDS
+   ======================================== */
+.card-indigo {
+    border-color: #6610f2;
+}
+
+    .card-indigo .card-header {
+        background-color: #6610f2;
+        border-bottom-color: #560dd3;
+        color: white;
+    }
+
+    .card-indigo .card-footer {
+        background-color: rgba(102, 16, 242, 0.03);
+        border-top-color: #6610f2;
+    }
+
+/* ========================================
+   PAGINATION
+   ======================================== */
+.pagination .page-link {
+    color: #6610f2;
+}
+
+    .pagination .page-link:hover {
+        color: #520dc2;
+        background-color: #e9ecef;
+        border-color: #dee2e6;
+    }
+
+    .pagination .page-link:focus {
+        color: #520dc2;
+        box-shadow: 0 0 0 0.25rem rgba(102, 16, 242, 0.25);
+    }
+
+.pagination .page-item.active .page-link {
+    background-color: #6610f2;
+    border-color: #6610f2;
+}
+
+/* ========================================
+   SPINNERS
+   ======================================== */
+.spinner-border.text-indigo {
+    color: #6610f2 !important;
+}
+
+.spinner-grow.text-indigo {
+    color: #6610f2 !important;
+}
+
+/* ========================================
+   BREADCRUMB
+   ======================================== */
+.breadcrumb-indigo .breadcrumb-item.active {
+    color: #6610f2;
+}
+
+/* ========================================
+   DROPDOWN
+   ======================================== */
+.dropdown-menu .dropdown-item.active,
+.dropdown-menu .dropdown-item:active {
+    background-color: #6610f2;
+    color: #fff;
+}
+
+/* ========================================
+   UTILIDADES PERSONALIZADAS
+   ======================================== */
+
+/* Hover effects */
+.hover-bg-indigo:hover {
+    background-color: #6610f2 !important;
+    color: white !important;
+    transition: all 0.2s ease-in-out;
+}
+
+.hover-text-indigo:hover {
+    color: #6610f2 !important;
+    transition: color 0.2s ease-in-out;
+}
+
+/* Shadow con color índigo */
+.shadow-indigo {
+    box-shadow: 0 0.5rem 1rem rgba(102, 16, 242, 0.15) !important;
+}
+
+.shadow-indigo-sm {
+    box-shadow: 0 0.125rem 0.25rem rgba(102, 16, 242, 0.075) !important;
+}
+
+.shadow-indigo-lg {
+    box-shadow: 0 1rem 3rem rgba(102, 16, 242, 0.175) !important;
+}
+
+/* Opacidad de backgrounds */
+.bg-indigo-10 {
+    background-color: rgba(102, 16, 242, 0.1) !important;
+}
+
+.bg-indigo-25 {
+    background-color: rgba(102, 16, 242, 0.25) !important;
+}
+
+.bg-indigo-50 {
+    background-color: rgba(102, 16, 242, 0.5) !important;
+}
+
+.bg-indigo-75 {
+    background-color: rgba(102, 16, 242, 0.75) !important;
+}
+
+/* Variantes de tonos índigo según Bootstrap */
+.bg-indigo-100 {
+    background-color: #e0cffc !important;
+}
+
+.bg-indigo-200 {
+    background-color: #c29ffa !important;
+}
+
+.bg-indigo-300 {
+    background-color: #a370f7 !important;
+}
+
+.bg-indigo-400 {
+    background-color: #8540f5 !important;
+}
+
+.bg-indigo-500 {
+    background-color: #6610f2 !important;
+}
+/* Color base */
+.bg-indigo-600 {
+    background-color: #520dc2 !important;
+}
+
+.bg-indigo-700 {
+    background-color: #3d0991 !important;
+}
+
+.bg-indigo-800 {
+    background-color: #290661 !important;
+}
+
+.bg-indigo-900 {
+    background-color: #140330 !important;
+}
+
+.text-indigo-100 {
+    color: #e0cffc !important;
+}
+
+.text-indigo-200 {
+    color: #c29ffa !important;
+}
+
+.text-indigo-300 {
+    color: #a370f7 !important;
+}
+
+.text-indigo-400 {
+    color: #8540f5 !important;
+}
+
+.text-indigo-500 {
+    color: #6610f2 !important;
+}
+
+.text-indigo-600 {
+    color: #520dc2 !important;
+}
+
+.text-indigo-700 {
+    color: #3d0991 !important;
+}
+
+.text-indigo-800 {
+    color: #290661 !important;
+}
+
+.text-indigo-900 {
+    color: #140330 !important;
+}

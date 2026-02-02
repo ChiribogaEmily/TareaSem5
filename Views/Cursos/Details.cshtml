@@ -1,0 +1,35 @@
+﻿@model EmilyAyuda.Models.Curso
+
+@{
+    ViewData["Title"] = "Detalle del Curso";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<h1 class="text-indigo">@ViewData["Title"]</h1>
+
+<div class="card card-indigo shadow-indigo-sm mb-3">
+    <div class="card-header">Información del Curso</div>
+    <div class="card-body">
+        <dl class="row mb-0">
+            <dt class="col-sm-3">Nombre</dt>
+            <dd class="col-sm-9">@Html.DisplayFor(model => model.Nombre)</dd>
+
+            <dt class="col-sm-3">Descripción</dt>
+            <dd class="col-sm-9">@Html.DisplayFor(model => model.Descripcion)</dd>
+
+            <dt class="col-sm-3">Horas Semanales</dt>
+            <dd class="col-sm-9">@Html.DisplayFor(model => model.HorasSemanales)</dd>
+
+            <dt class="col-sm-3">Fecha de Inicio</dt>
+            <dd class="col-sm-9">@Html.DisplayFor(model => model.FechaInicio)</dd>
+
+            <dt class="col-sm-3">Activo</dt>
+            <dd class="col-sm-9">@Html.DisplayFor(model => model.Activo)</dd>
+        </dl>
+    </div>
+</div>
+
+<div>
+    <a class="btn btn-indigo me-2" asp-action="Edit" asp-route-id="@Model?.CursoId">Editar</a>
+    <a class="btn btn-outline-indigo" asp-action="Index">Volver a la Lista</a>
+</div>

@@ -1,0 +1,75 @@
+﻿@model EmilyAyuda.Models.Asistencia
+@{
+    ViewData["Title"] = "Editar Asistencia";
+}
+
+<div class="row justify-content-center">
+    <div class="col-md-8">
+        <div class="card shadow-indigo">
+            <div class="card-header bg-indigo text-white">
+                <h3 class="mb-0">Editar Asistencia</h3>
+            </div>
+            <div class="card-body p-4">
+                <form asp-action="Edit">
+                    <div asp-validation-summary="ModelOnly" class="alert alert-danger"></div>
+                    <input type="hidden" asp-for="AsistenciaId" />
+                    <div class="row">
+                        <div class="col-md-6 mb-3">
+                            <label asp-for="Fecha" class="form-label"></label>
+                            <input asp-for="Fecha" class="form-control" type="date" />
+                            <span asp-validation-for="Fecha" class="text-danger"></span>
+                        </div>
+                        <div class="col-md-6 mb-3">
+                            <label asp-for="HoraRegistro" class="form-label"></label>
+                            <input asp-for="HoraRegistro" class="form-control" type="time" />
+                            <span asp-validation-for="HoraRegistro" class="text-danger"></span>
+                        </div>
+                    </div>
+                    <div class="row">
+                        <div class="col-md-6 mb-3">
+                            <label asp-for="EstudianteId" class="form-label"></label>
+                            <select asp-for="EstudianteId" class="form-select" asp-items="ViewBag.EstudianteId"></select>
+                            <span asp-validation-for="EstudianteId" class="text-danger"></span>
+                        </div>
+                        <div class="col-md-6 mb-3">
+                            <label asp-for="CursoId" class="form-label"></label>
+                            <select asp-for="CursoId" class="form-select" asp-items="ViewBag.CursoId"></select>
+                            <span asp-validation-for="CursoId" class="text-danger"></span>
+                        </div>
+                    </div>
+                    <div class="row">
+                        <div class="col-md-12 mb-3">
+                            <label asp-for="Observaciones" class="form-label"></label>
+                            <textarea asp-for="Observaciones" class="form-control" rows="3"></textarea>
+                            <span asp-validation-for="Observaciones" class="text-danger"></span>
+                        </div>
+                    </div>
+                    <div class="row">
+                        <div class="col-md-6 mb-3">
+                            <div class="form-check">
+                                <input class="form-check-input" asp-for="Presente" />
+                                <label class="form-check-label" asp-for="Presente"></label>
+                            </div>
+                        </div>
+                        <div class="col-md-6 mb-3">
+                            <div class="form-check">
+                                <input class="form-check-input" asp-for="Justificada" />
+                                <label class="form-check-label" asp-for="Justificada"></label>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="mt-4">
+                        <button type="submit" class="btn btn-indigo">Guardar Cambios</button>
+                        <a asp-action="Index" class="btn btn-outline-secondary">Cancelar</a>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+}
